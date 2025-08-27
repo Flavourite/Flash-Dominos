@@ -1,0 +1,272 @@
+* {
+    list-style-type: none;
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+
+#header {
+    display: flex;
+    justify-content: space-between;
+    background: dodgerblue;
+    padding: 10px;
+    height: 90px;
+}
+
+#list {
+    display: flex;
+}
+
+#nav {
+    display: flex;
+    align-items: center;
+}
+
+#logo {
+    display: flex;
+    align-items: center;
+}
+
+#dominoslogo {
+    height: 100%;
+    border-radius: 30%;
+
+}
+
+#logo-text {
+    padding: 15px;
+    font-size: 25px;
+    font-family: lucida calligraphy;
+}
+
+#list a {
+    padding: 15px;
+    font-size: 25px;
+    color: white;
+}
+
+#list i {
+    padding: 10px;
+    color: firebrick;
+}
+
+#list a:hover {
+    color: orangered;
+    transition: 1s;
+    font-size: 23px;
+}
+
+#part1 {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    font-size: 20px;
+}
+
+#part1 button {
+    background: orangered;
+    font-size: 25px;
+    color: white;
+    width: 10rem;
+    border: 1px orangered solid;
+    border-radius: 5px;
+    margin: 0 15px;
+}
+
+#container {
+    margin: 50px 10px;
+}
+
+#sub-container {
+    display: flex;
+    justify-content: center;
+    height: 32rem;
+}
+
+#comboimg1 {
+    width: 100%;
+    height: 99%;
+}
+
+#combo1 {
+    width: 53%;
+    margin: 0 7px;
+}
+
+#scombo {
+    margin: 6px 0;
+}
+
+#sub-cont {
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.pizza {
+    width: 40%;
+    height: 20rem;
+    margin-top: 100px;
+    margin-left: 70px;
+    margin-right: 70px;
+    display: flex;
+    justify-content: center;
+}
+
+.pizza-img {
+    width: 90%;
+    height: 100%;
+}
+
+.spizza {
+    width: 40%;
+    height: 20rem;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+#footer {
+    font-family: lucida fax;
+    display: flex;
+    justify-content: center;
+    font-size: 20px;
+    color: #ccc;
+    background: dodgerblue;
+}
+
+#bars {
+    display: none;
+    font-size: 30px;
+    margin: 0 40px;
+}
+
+.hambuger {
+    position: relative;
+}
+
+@media screen and (max-width: 900px) {
+
+    #logo p {
+        font-size: 30px;
+        font-weight: 700;
+    }
+
+    #list {
+        display: none;
+        background: dodgerblue;
+        position: absolute;
+        top: 35px;
+        right: -10px;
+        border-radius: 20px;
+    }
+
+    #list li {
+        width: 250px;
+        font-size: 30px;
+    }
+
+    #list a {
+        font-size: 35px;
+    }
+
+    #bars {
+        display: block;
+    }
+
+    .hambuger:hover #list {
+        display: block;
+    }
+
+    #part1 {
+        text-align: center;
+        width: 64%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 0;
+    }
+
+    #container {
+        margin: 50px 10px;
+        display: flex;
+        /* justify-content: center; */
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #sub-container {
+        height: 25rem;
+    }
+
+    #combo2 {
+        height: 100%;
+    }
+
+    #fcombo {
+        height: 50%;
+    }
+
+    #scombo {
+        height: 50%;
+    }
+
+    .comboimg2 {
+        height: 95%;
+
+    }
+
+    #sub-cont {
+        height: 20rem;
+    }
+
+    .pizza-img {
+        height: 70%;
+        width: 120%;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    #list li {
+        width: 190px;
+        font-size: 30px;
+    }
+
+    #list a {
+        font-size: 25px;
+    }
+
+    #part1text {
+        font-size: 17px;
+    }
+
+    #part1 {
+        width: 100%;
+    }
+
+    #sub-container {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    #combo2 {
+        display: flex;
+        width: 100%;
+    }
+
+    #fcombo {
+        width: 40%;
+    }
+
+    #scombo {
+        width: 40%;
+    }
+
+    .comboimg2 {
+        width: 100%;
+    }
+}
